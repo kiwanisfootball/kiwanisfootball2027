@@ -418,227 +418,232 @@
     ],
     "rosters": [
       {
-        "team": "EAGLES",
+        "team": "RAIDERS",
         "players": [
           {
-            "nombre": "Nicolae",
-            "apellido": "Bordanea",
+            "nombre": "Luca",
+            "apellido": "Ciniglio",
             "jersey": "0"
           },
           {
-            "nombre": "Luis",
-            "apellido": "Fernández",
+            "nombre": "Gerardo",
+            "apellido": "Echeverria",
             "jersey": "1"
           },
           {
-            "nombre": "Miguel",
-            "apellido": "Hernández",
+            "nombre": "Raul",
+            "apellido": "Barraza",
             "jersey": "2"
           },
           {
-            "nombre": "Daniel",
-            "apellido": "Coronado",
+            "nombre": "John",
+            "apellido": "Collins",
             "jersey": "3"
           },
           {
-            "nombre": "Otmar",
-            "apellido": "Joseph",
+            "nombre": "Diego",
+            "apellido": "Vaz",
             "jersey": "4"
           },
           {
-            "nombre": "Juan Diego",
-            "apellido": "Rodriguez",
+            "nombre": "Jorge Elias",
+            "apellido": "Beirouti Salazar",
             "jersey": "5"
           },
           {
-            "nombre": "Keniel",
-            "apellido": "Scarlett",
+            "nombre": "Juan Raul",
+            "apellido": "Dominguez",
             "jersey": "6"
           },
           {
-            "nombre": "Gabriel",
-            "apellido": "Aleman",
+            "nombre": "Walter",
+            "apellido": "Coriat",
             "jersey": "7"
           },
           {
-            "nombre": "Ricardo",
-            "apellido": "De Leon",
+            "nombre": "Daniel",
+            "apellido": "Alvarado",
             "jersey": "8"
           },
           {
-            "nombre": "Ethan",
-            "apellido": "Diaz",
+            "nombre": "Jose",
+            "apellido": "Joly",
+            "jersey": "9"
+          },
+          {
+            "nombre": "Riccardo",
+            "apellido": "Francolini",
             "jersey": "10"
           },
           {
-            "nombre": "Diego",
-            "apellido": "Coronado",
+            "nombre": "Alberto",
+            "apellido": "Bissot",
             "jersey": "11"
           },
           {
-            "nombre": "Joseph James",
-            "apellido": "Robertson Lopez",
+            "nombre": "Ivan",
+            "apellido": "Garcia",
+            "jersey": "12"
+          },
+          {
+            "nombre": "Diego",
+            "apellido": "Shirola",
             "jersey": "13"
           },
           {
-            "nombre": "Aizar",
-            "apellido": "Bula",
-            "jersey": "18"
+            "nombre": "Jael",
+            "apellido": "Chevez",
+            "jersey": "14"
           },
           {
-            "nombre": "Joaquín",
-            "apellido": "Dutari",
-            "jersey": "19"
-          },
-          {
-            "nombre": "Roberto",
-            "apellido": "Armijo",
-            "jersey": "20"
-          },
-          {
-            "nombre": "Carlos",
-            "apellido": "Araúz",
-            "jersey": "21"
-          },
-          {
-            "nombre": "Alezandros",
-            "apellido": "Mora",
-            "jersey": "23"
-          },
-          {
-            "nombre": "Samuel",
-            "apellido": "Sánchez",
-            "jersey": "24"
-          },
-          {
-            "nombre": "Orlando",
-            "apellido": "De los Ríos",
-            "jersey": "25"
-          },
-          {
-            "nombre": "Juan David",
-            "apellido": "Quintero",
-            "jersey": "26"
-          },
-          {
-            "nombre": "Kennell",
-            "apellido": "Gavidia",
-            "jersey": "28"
-          },
-          {
-            "nombre": "Sebastian",
-            "apellido": "Guizado",
-            "jersey": "36"
-          },
-          {
-            "nombre": "Gabriel",
-            "apellido": "Batista",
-            "jersey": "38"
-          },
-          {
-            "nombre": "Eric",
-            "apellido": "Gómez",
-            "jersey": "42"
+            "nombre": "Abel",
+            "apellido": "Perez",
+            "jersey": "15"
           },
           {
             "nombre": "Fabian",
-            "apellido": "Pousa",
-            "jersey": "50"
+            "apellido": "Carbonell",
+            "jersey": "17"
           },
           {
-            "nombre": "David",
-            "apellido": "Atencio",
-            "jersey": "52"
+            "nombre": "Diego",
+            "apellido": "Rapa",
+            "jersey": "19"
           },
           {
-            "nombre": "Bruno",
-            "apellido": "Vásquez",
-            "jersey": "54"
+            "nombre": "Santiago",
+            "apellido": "Franceschi",
+            "jersey": "20"
           },
           {
-            "nombre": "Gabriel",
-            "apellido": "Quintana",
-            "jersey": "55"
+            "nombre": "Esteban",
+            "apellido": "Paz",
+            "jersey": "21"
           },
           {
-            "nombre": "Jordy Alejandro",
-            "apellido": "Guzmán Sanjur",
-            "jersey": "59"
+            "nombre": "Diego",
+            "apellido": "Mola",
+            "jersey": "22"
           },
           {
-            "nombre": "Arnulfo",
-            "apellido": "Checa",
-            "jersey": "60"
-          },
-          {
-            "nombre": "Jairo",
-            "apellido": "Zaldivar",
-            "jersey": "62"
+            "nombre": "Mateo",
+            "apellido": "Fernandez",
+            "jersey": "23"
           },
           {
             "nombre": "Fernando",
-            "apellido": "Guevara",
-            "jersey": "65"
+            "apellido": "Sanchez",
+            "jersey": "26"
           },
           {
-            "nombre": "Gian Lucca",
-            "apellido": "Mendez",
-            "jersey": "66"
+            "nombre": "Edrick",
+            "apellido": "Rodriguez",
+            "jersey": "27"
           },
           {
-            "nombre": "Abdiel",
-            "apellido": "Abreu",
+            "nombre": "Ariel",
+            "apellido": "Saez",
+            "jersey": "31"
+          },
+          {
+            "nombre": "Luis Felipe",
+            "apellido": "Ferrer Palma",
+            "jersey": "32"
+          },
+          {
+            "nombre": "Jose",
+            "apellido": "Florez",
+            "jersey": "42"
+          },
+          {
+            "nombre": "Juan",
+            "apellido": "Chanis",
+            "jersey": "48"
+          },
+          {
+            "nombre": "LiSandro",
+            "apellido": "Cunningham",
+            "jersey": "50"
+          },
+          {
+            "nombre": "Kadir",
+            "apellido": "Quintero",
+            "jersey": "51"
+          },
+          {
+            "nombre": "Kevin",
+            "apellido": "Lau",
+            "jersey": "52"
+          },
+          {
+            "nombre": "Lucas",
+            "apellido": "Dutari",
+            "jersey": "54"
+          },
+          {
+            "nombre": "Paolo",
+            "apellido": "Mandiche",
+            "jersey": "55"
+          },
+          {
+            "nombre": "Juan Vicente",
+            "apellido": "Saenz",
+            "jersey": "56"
+          },
+          {
+            "nombre": "Alessandro (Red)",
+            "apellido": "Gonzalez",
+            "jersey": "57"
+          },
+          {
+            "nombre": "Francisco",
+            "apellido": "Linares",
+            "jersey": "58"
+          },
+          {
+            "nombre": "Brayan",
+            "apellido": "Moreno",
+            "jersey": "64"
+          },
+          {
+            "nombre": "Carlos Ernesto",
+            "apellido": "Arosemena",
             "jersey": "67"
           },
           {
-            "nombre": "Camilo",
-            "apellido": "Barona",
+            "nombre": "Alberto",
+            "apellido": "Henríquez",
             "jersey": "69"
           },
           {
-            "nombre": "Dilan",
-            "apellido": "Dávila",
-            "jersey": "70"
-          },
-          {
-            "nombre": "Fabián Enrique",
-            "apellido": "Sánchez Bosquez",
+            "nombre": "Samuel",
+            "apellido": "Cruz",
             "jersey": "71"
           },
           {
-            "nombre": "Alexander",
-            "apellido": "Delgado",
+            "nombre": "Felipe",
+            "apellido": "Martinez",
             "jersey": "72"
           },
           {
-            "nombre": "Rodolfo",
-            "apellido": "Morales",
-            "jersey": "73"
-          },
-          {
-            "nombre": "Daniel",
-            "apellido": "Vilar",
-            "jersey": "76"
-          },
-          {
-            "nombre": "Michael",
-            "apellido": "Quiel",
+            "nombre": "Diego",
+            "apellido": "Batista",
             "jersey": "77"
           },
           {
-            "nombre": "Brian",
-            "apellido": "De la Rosa",
-            "jersey": "80"
+            "nombre": "Jason",
+            "apellido": "Fullerton",
+            "jersey": "83"
           },
           {
-            "nombre": "Juan David",
-            "apellido": "Palacios",
-            "jersey": "87"
+            "nombre": "Anthony",
+            "apellido": "Boyd",
+            "jersey": "89"
           },
           {
-            "nombre": "Juan Pablo",
-            "apellido": "Cuero",
-            "jersey": "91"
+            "nombre": "Fernando",
+            "apellido": "Marquez",
+            "jersey": "95"
           }
         ]
       },
@@ -1103,236 +1108,6 @@
         ]
       },
       {
-        "team": "RAIDERS",
-        "players": [
-          {
-            "nombre": "Luca",
-            "apellido": "Ciniglio",
-            "jersey": "0"
-          },
-          {
-            "nombre": "Gerardo",
-            "apellido": "Echeverria",
-            "jersey": "1"
-          },
-          {
-            "nombre": "Raul",
-            "apellido": "Barraza",
-            "jersey": "2"
-          },
-          {
-            "nombre": "John",
-            "apellido": "Collins",
-            "jersey": "3"
-          },
-          {
-            "nombre": "Diego",
-            "apellido": "Vaz",
-            "jersey": "4"
-          },
-          {
-            "nombre": "Jorge Elias",
-            "apellido": "Beirouti Salazar",
-            "jersey": "5"
-          },
-          {
-            "nombre": "Juan Raul",
-            "apellido": "Dominguez",
-            "jersey": "6"
-          },
-          {
-            "nombre": "Walter",
-            "apellido": "Coriat",
-            "jersey": "7"
-          },
-          {
-            "nombre": "Daniel",
-            "apellido": "Alvarado",
-            "jersey": "8"
-          },
-          {
-            "nombre": "Jose",
-            "apellido": "Joly",
-            "jersey": "9"
-          },
-          {
-            "nombre": "Riccardo",
-            "apellido": "Francolini",
-            "jersey": "10"
-          },
-          {
-            "nombre": "Alberto",
-            "apellido": "Bissot",
-            "jersey": "11"
-          },
-          {
-            "nombre": "Ivan",
-            "apellido": "Garcia",
-            "jersey": "12"
-          },
-          {
-            "nombre": "Diego",
-            "apellido": "Shirola",
-            "jersey": "13"
-          },
-          {
-            "nombre": "Jael",
-            "apellido": "Chevez",
-            "jersey": "14"
-          },
-          {
-            "nombre": "Abel",
-            "apellido": "Perez",
-            "jersey": "15"
-          },
-          {
-            "nombre": "Fabian",
-            "apellido": "Carbonell",
-            "jersey": "17"
-          },
-          {
-            "nombre": "Diego",
-            "apellido": "Rapa",
-            "jersey": "19"
-          },
-          {
-            "nombre": "Santiago",
-            "apellido": "Franceschi",
-            "jersey": "20"
-          },
-          {
-            "nombre": "Esteban",
-            "apellido": "Paz",
-            "jersey": "21"
-          },
-          {
-            "nombre": "Diego",
-            "apellido": "Mola",
-            "jersey": "22"
-          },
-          {
-            "nombre": "Mateo",
-            "apellido": "Fernandez",
-            "jersey": "23"
-          },
-          {
-            "nombre": "Fernando",
-            "apellido": "Sanchez",
-            "jersey": "26"
-          },
-          {
-            "nombre": "Edrick",
-            "apellido": "Rodriguez",
-            "jersey": "27"
-          },
-          {
-            "nombre": "Ariel",
-            "apellido": "Saez",
-            "jersey": "31"
-          },
-          {
-            "nombre": "Luis Felipe",
-            "apellido": "Ferrer Palma",
-            "jersey": "32"
-          },
-          {
-            "nombre": "Jose",
-            "apellido": "Florez",
-            "jersey": "42"
-          },
-          {
-            "nombre": "Juan",
-            "apellido": "Chanis",
-            "jersey": "48"
-          },
-          {
-            "nombre": "LiSandro",
-            "apellido": "Cunningham",
-            "jersey": "50"
-          },
-          {
-            "nombre": "Kadir",
-            "apellido": "Quintero",
-            "jersey": "51"
-          },
-          {
-            "nombre": "Kevin",
-            "apellido": "Lau",
-            "jersey": "52"
-          },
-          {
-            "nombre": "Lucas",
-            "apellido": "Dutari",
-            "jersey": "54"
-          },
-          {
-            "nombre": "Paolo",
-            "apellido": "Mandiche",
-            "jersey": "55"
-          },
-          {
-            "nombre": "Juan Vicente",
-            "apellido": "Saenz",
-            "jersey": "56"
-          },
-          {
-            "nombre": "Alessandro (Red)",
-            "apellido": "Gonzalez",
-            "jersey": "57"
-          },
-          {
-            "nombre": "Francisco",
-            "apellido": "Linares",
-            "jersey": "58"
-          },
-          {
-            "nombre": "Brayan",
-            "apellido": "Moreno",
-            "jersey": "64"
-          },
-          {
-            "nombre": "Carlos Ernesto",
-            "apellido": "Arosemena",
-            "jersey": "67"
-          },
-          {
-            "nombre": "Alberto",
-            "apellido": "Henríquez",
-            "jersey": "69"
-          },
-          {
-            "nombre": "Samuel",
-            "apellido": "Cruz",
-            "jersey": "71"
-          },
-          {
-            "nombre": "Felipe",
-            "apellido": "Martinez",
-            "jersey": "72"
-          },
-          {
-            "nombre": "Diego",
-            "apellido": "Batista",
-            "jersey": "77"
-          },
-          {
-            "nombre": "Jason",
-            "apellido": "Fullerton",
-            "jersey": "83"
-          },
-          {
-            "nombre": "Anthony",
-            "apellido": "Boyd",
-            "jersey": "89"
-          },
-          {
-            "nombre": "Fernando",
-            "apellido": "Marquez",
-            "jersey": "95"
-          }
-        ]
-      },
-      {
         "team": "KOLTS",
         "players": [
           {
@@ -1549,6 +1324,231 @@
             "nombre": "PETER",
             "apellido": "FERNANDEZ",
             "jersey": "87"
+          }
+        ]
+      },
+      {
+        "team": "EAGLES",
+        "players": [
+          {
+            "nombre": "Nicolae",
+            "apellido": "Bordanea",
+            "jersey": "0"
+          },
+          {
+            "nombre": "Luis",
+            "apellido": "Fernández",
+            "jersey": "1"
+          },
+          {
+            "nombre": "Miguel",
+            "apellido": "Hernández",
+            "jersey": "2"
+          },
+          {
+            "nombre": "Daniel",
+            "apellido": "Coronado",
+            "jersey": "3"
+          },
+          {
+            "nombre": "Otmar",
+            "apellido": "Joseph",
+            "jersey": "4"
+          },
+          {
+            "nombre": "Juan Diego",
+            "apellido": "Rodriguez",
+            "jersey": "5"
+          },
+          {
+            "nombre": "Keniel",
+            "apellido": "Scarlett",
+            "jersey": "6"
+          },
+          {
+            "nombre": "Gabriel",
+            "apellido": "Aleman",
+            "jersey": "7"
+          },
+          {
+            "nombre": "Ricardo",
+            "apellido": "De Leon",
+            "jersey": "8"
+          },
+          {
+            "nombre": "Ethan",
+            "apellido": "Diaz",
+            "jersey": "10"
+          },
+          {
+            "nombre": "Diego",
+            "apellido": "Coronado",
+            "jersey": "11"
+          },
+          {
+            "nombre": "Joseph James",
+            "apellido": "Robertson Lopez",
+            "jersey": "13"
+          },
+          {
+            "nombre": "Aizar",
+            "apellido": "Bula",
+            "jersey": "18"
+          },
+          {
+            "nombre": "Joaquín",
+            "apellido": "Dutari",
+            "jersey": "19"
+          },
+          {
+            "nombre": "Roberto",
+            "apellido": "Armijo",
+            "jersey": "20"
+          },
+          {
+            "nombre": "Carlos",
+            "apellido": "Araúz",
+            "jersey": "21"
+          },
+          {
+            "nombre": "Alezandros",
+            "apellido": "Mora",
+            "jersey": "23"
+          },
+          {
+            "nombre": "Samuel",
+            "apellido": "Sánchez",
+            "jersey": "24"
+          },
+          {
+            "nombre": "Orlando",
+            "apellido": "De los Ríos",
+            "jersey": "25"
+          },
+          {
+            "nombre": "Juan David",
+            "apellido": "Quintero",
+            "jersey": "26"
+          },
+          {
+            "nombre": "Kennell",
+            "apellido": "Gavidia",
+            "jersey": "28"
+          },
+          {
+            "nombre": "Sebastian",
+            "apellido": "Guizado",
+            "jersey": "36"
+          },
+          {
+            "nombre": "Gabriel",
+            "apellido": "Batista",
+            "jersey": "38"
+          },
+          {
+            "nombre": "Eric",
+            "apellido": "Gómez",
+            "jersey": "42"
+          },
+          {
+            "nombre": "Fabian",
+            "apellido": "Pousa",
+            "jersey": "50"
+          },
+          {
+            "nombre": "David",
+            "apellido": "Atencio",
+            "jersey": "52"
+          },
+          {
+            "nombre": "Bruno",
+            "apellido": "Vásquez",
+            "jersey": "54"
+          },
+          {
+            "nombre": "Gabriel",
+            "apellido": "Quintana",
+            "jersey": "55"
+          },
+          {
+            "nombre": "Jordy Alejandro",
+            "apellido": "Guzmán Sanjur",
+            "jersey": "59"
+          },
+          {
+            "nombre": "Arnulfo",
+            "apellido": "Checa",
+            "jersey": "60"
+          },
+          {
+            "nombre": "Jairo",
+            "apellido": "Zaldivar",
+            "jersey": "62"
+          },
+          {
+            "nombre": "Fernando",
+            "apellido": "Guevara",
+            "jersey": "65"
+          },
+          {
+            "nombre": "Gian Lucca",
+            "apellido": "Mendez",
+            "jersey": "66"
+          },
+          {
+            "nombre": "Abdiel",
+            "apellido": "Abreu",
+            "jersey": "67"
+          },
+          {
+            "nombre": "Camilo",
+            "apellido": "Barona",
+            "jersey": "69"
+          },
+          {
+            "nombre": "Dilan",
+            "apellido": "Dávila",
+            "jersey": "70"
+          },
+          {
+            "nombre": "Fabián Enrique",
+            "apellido": "Sánchez Bosquez",
+            "jersey": "71"
+          },
+          {
+            "nombre": "Alexander",
+            "apellido": "Delgado",
+            "jersey": "72"
+          },
+          {
+            "nombre": "Rodolfo",
+            "apellido": "Morales",
+            "jersey": "73"
+          },
+          {
+            "nombre": "Daniel",
+            "apellido": "Vilar",
+            "jersey": "76"
+          },
+          {
+            "nombre": "Michael",
+            "apellido": "Quiel",
+            "jersey": "77"
+          },
+          {
+            "nombre": "Brian",
+            "apellido": "De la Rosa",
+            "jersey": "80"
+          },
+          {
+            "nombre": "Juan David",
+            "apellido": "Palacios",
+            "jersey": "87"
+          },
+          {
+            "nombre": "Juan Pablo",
+            "apellido": "Cuero",
+            "jersey": "91"
           }
         ]
       }
@@ -1973,162 +1973,187 @@
     ],
     "rosters": [
       {
-        "team": "RAIDERS",
+        "team": "KOLTS",
         "players": [
           {
-            "nombre": "Santiago",
-            "apellido": "Sánchez",
-            "jersey": "0"
-          },
-          {
-            "nombre": "Juan",
-            "apellido": "Vincensini",
-            "jersey": "1"
-          },
-          {
-            "nombre": "Juan Manuel",
-            "apellido": "Aizpurúa",
+            "nombre": "IAN",
+            "apellido": "LAO",
             "jersey": "2"
           },
           {
-            "nombre": "Julián",
-            "apellido": "Mcleod",
+            "nombre": "DAMIAN",
+            "apellido": "ESPINOSA CALVO",
             "jersey": "3"
           },
           {
-            "nombre": "Iker",
-            "apellido": "Goytia",
+            "nombre": "NOAH KAL-EL",
+            "apellido": "BAEZ URRIOLA",
             "jersey": "4"
           },
           {
-            "nombre": "Fabian",
-            "apellido": "Jiménez",
+            "nombre": "ALVARO ALBERTO",
+            "apellido": "TOMÁS REYES",
             "jersey": "5"
           },
           {
-            "nombre": "Felipe",
-            "apellido": "Márquez",
-            "jersey": "6"
-          },
-          {
-            "nombre": "Ariel",
-            "apellido": "Barnett",
-            "jersey": "7"
-          },
-          {
-            "nombre": "Joaquin",
-            "apellido": "Pinzón",
-            "jersey": "8"
-          },
-          {
-            "nombre": "Felipe",
-            "apellido": "Ramírez",
-            "jersey": "9"
-          },
-          {
-            "nombre": "Gael",
-            "apellido": "Guzman",
+            "nombre": "ELIAS",
+            "apellido": "KRASELNICK",
             "jersey": "10"
           },
           {
-            "nombre": "Diego",
-            "apellido": "Him",
+            "nombre": "JULIAN ESTEBAN",
+            "apellido": "REINOSO CHIRIBOGA",
             "jersey": "11"
           },
           {
-            "nombre": "Javierivan",
-            "apellido": "Rodríguez",
+            "nombre": "JORGE",
+            "apellido": "TORRES",
+            "jersey": "12"
+          },
+          {
+            "nombre": "IGNACIO",
+            "apellido": "DE SAINT MALO",
             "jersey": "13"
           },
           {
-            "nombre": "Lucas",
-            "apellido": "Campos",
-            "jersey": "14"
+            "nombre": "THIAGO",
+            "apellido": "PEREGRINA",
+            "jersey": "15"
           },
           {
-            "nombre": "Roberto",
-            "apellido": "Ferrer",
-            "jersey": "17"
-          },
-          {
-            "nombre": "Ian",
-            "apellido": "Broce",
+            "nombre": "TOBIAS",
+            "apellido": "PORTELA",
             "jersey": "18"
           },
           {
-            "nombre": "Juan Alberto",
-            "apellido": "Sosa",
+            "nombre": "JHAIR",
+            "apellido": "GREENIDGE",
             "jersey": "20"
           },
           {
-            "nombre": "Felipe",
-            "apellido": "Jiménez",
-            "jersey": "21"
-          },
-          {
-            "nombre": "Juan José",
-            "apellido": "Velarde",
+            "nombre": "CHRISTIAN",
+            "apellido": "VALENCIA",
             "jersey": "22"
           },
           {
-            "nombre": "Lucas",
-            "apellido": "Espinosa",
-            "jersey": "23"
+            "nombre": "CARLOS ALEXIS",
+            "apellido": "DE GRACIA",
+            "jersey": "25"
           },
           {
-            "nombre": "Gianluigi",
-            "apellido": "Espino",
-            "jersey": "24"
-          },
-          {
-            "nombre": "Bruno",
-            "apellido": "Giugno",
+            "nombre": "JESUS NAZARETH",
+            "apellido": "LANIADO BONILLA",
             "jersey": "26"
           },
           {
-            "nombre": "Luis",
-            "apellido": "Cleghorn",
+            "nombre": "LUCAS",
+            "apellido": "CARVAJAL",
+            "jersey": "29"
+          },
+          {
+            "nombre": "ALEJANDRO",
+            "apellido": "VEGA CUENCA",
+            "jersey": "33"
+          },
+          {
+            "nombre": "DIEGO ANTONIO",
+            "apellido": "SANMARTIN ARIAS",
+            "jersey": "42"
+          },
+          {
+            "nombre": "EDUARDO XAVIER",
+            "apellido": "GOMEZ SOLIS",
             "jersey": "44"
           },
           {
-            "nombre": "Lucas",
-            "apellido": "Muñoz",
+            "nombre": "ARTUR",
+            "apellido": "PALLEROLA",
             "jersey": "50"
           },
           {
-            "nombre": "Andrei",
-            "apellido": "Alvarado",
-            "jersey": "55"
+            "nombre": "IAN",
+            "apellido": "SERRANO",
+            "jersey": "51"
           },
           {
-            "nombre": "Julio",
-            "apellido": "Mosquera",
-            "jersey": "56"
+            "nombre": "ALFREDO",
+            "apellido": "CARABALLO",
+            "jersey": "53"
           },
           {
-            "nombre": "Joaquín",
-            "apellido": "Jiménez",
+            "nombre": "IAN LUCAS",
+            "apellido": "ARJONA",
             "jersey": "58"
           },
           {
-            "nombre": "Mateo",
-            "apellido": "Lyma Young",
-            "jersey": "69"
+            "nombre": "VALENTIN JOSE",
+            "apellido": "SALAZAR CASTILLO",
+            "jersey": "67"
           },
           {
-            "nombre": "Emmanuel",
-            "apellido": "Medina",
+            "nombre": "ANGELO",
+            "apellido": "DE AGUIAR",
+            "jersey": "70"
+          },
+          {
+            "nombre": "JOSEPH",
+            "apellido": "PINTO",
+            "jersey": "71"
+          },
+          {
+            "nombre": "MARCO",
+            "apellido": "HERNANDEZ",
             "jersey": "72"
           },
           {
-            "nombre": "Gustavo",
-            "apellido": "Guerrero",
+            "nombre": "ANGELLO",
+            "apellido": "RESTREPO",
             "jersey": "73"
           },
           {
-            "nombre": "Ibero",
-            "apellido": "Fernández",
+            "nombre": "YARETH",
+            "apellido": "PEREZ",
+            "jersey": "74"
+          },
+          {
+            "nombre": "JONATHAN ALEXANDER",
+            "apellido": "LOPEZ FRANCO",
+            "jersey": "75"
+          },
+          {
+            "nombre": "JOSE",
+            "apellido": "WONG",
+            "jersey": "76"
+          },
+          {
+            "nombre": "ANDER SAID",
+            "apellido": "SAAVEDRA PIMENTEL",
             "jersey": "77"
+          },
+          {
+            "nombre": "ESTEBAN ELIAS",
+            "apellido": "CABALLERO CERRUD",
+            "jersey": "79"
+          },
+          {
+            "nombre": "HAILE GINMAR",
+            "apellido": "DE LA CRUZ CAÑIZALEZ",
+            "jersey": "85"
+          },
+          {
+            "nombre": "SEBASTIAN",
+            "apellido": "ALFAYA",
+            "jersey": "88"
+          },
+          {
+            "nombre": "JUAN FELIPE",
+            "apellido": "CARRIZO",
+            "jersey": "90"
+          },
+          {
+            "nombre": "JAY",
+            "apellido": "EDWARDS",
+            "jersey": "92"
           }
         ]
       },
@@ -2318,6 +2343,181 @@
         ]
       },
       {
+        "team": "DRAGONS",
+        "players": [
+          {
+            "nombre": "FABIO",
+            "apellido": "QUIROS",
+            "jersey": "1"
+          },
+          {
+            "nombre": "DYLAN",
+            "apellido": "MUSSA",
+            "jersey": "4"
+          },
+          {
+            "nombre": "ABEL",
+            "apellido": "RUIZ-DUNKLEY",
+            "jersey": "5"
+          },
+          {
+            "nombre": "NICOLAS",
+            "apellido": "BERGANZA",
+            "jersey": "7"
+          },
+          {
+            "nombre": "MARCOS",
+            "apellido": "TREJO",
+            "jersey": "8"
+          },
+          {
+            "nombre": "EMILIO",
+            "apellido": "CANDANEDO",
+            "jersey": "9"
+          },
+          {
+            "nombre": "FERMIN",
+            "apellido": "CASTAÑEDAS",
+            "jersey": "10"
+          },
+          {
+            "nombre": "CLEANDRO",
+            "apellido": "GUAMBA",
+            "jersey": "11"
+          },
+          {
+            "nombre": "FRANCISCO",
+            "apellido": "ARJONA",
+            "jersey": "13"
+          },
+          {
+            "nombre": "JUAN SEBATIAN",
+            "apellido": "MAHECHA",
+            "jersey": "14"
+          },
+          {
+            "nombre": "TAYRON",
+            "apellido": "MEJIA",
+            "jersey": "15"
+          },
+          {
+            "nombre": "ANDRES",
+            "apellido": "MIRANDA",
+            "jersey": "17"
+          },
+          {
+            "nombre": "JERMAINE",
+            "apellido": "BYNOE",
+            "jersey": "21"
+          },
+          {
+            "nombre": "JORGE LUIS",
+            "apellido": "CANO MOCK",
+            "jersey": "23"
+          },
+          {
+            "nombre": "ISMAEL",
+            "apellido": "JAEN",
+            "jersey": "30"
+          },
+          {
+            "nombre": "CESAR",
+            "apellido": "RUIZ-DUNKLEY",
+            "jersey": "40"
+          },
+          {
+            "nombre": "EDUARDO",
+            "apellido": "CRESPO",
+            "jersey": "44"
+          },
+          {
+            "nombre": "PABLO",
+            "apellido": "LUNA",
+            "jersey": "48"
+          },
+          {
+            "nombre": "ANDRES",
+            "apellido": "PEREN",
+            "jersey": "50"
+          },
+          {
+            "nombre": "SEBASTIAN",
+            "apellido": "OCA",
+            "jersey": "51"
+          },
+          {
+            "nombre": "ESQUIVEL",
+            "apellido": "DWAYNE",
+            "jersey": "52"
+          },
+          {
+            "nombre": "ORLANDO",
+            "apellido": "DE LEON",
+            "jersey": "53"
+          },
+          {
+            "nombre": "MATHIAS",
+            "apellido": "MAU",
+            "jersey": "61"
+          },
+          {
+            "nombre": "JOSUE",
+            "apellido": "GOMEZ",
+            "jersey": "64"
+          },
+          {
+            "nombre": "BRYAN",
+            "apellido": "SANCHEZ",
+            "jersey": "65"
+          },
+          {
+            "nombre": "QUINCY",
+            "apellido": "GLADDEN",
+            "jersey": "67"
+          },
+          {
+            "nombre": "KAEL",
+            "apellido": "SMITH",
+            "jersey": "68"
+          },
+          {
+            "nombre": "TRININSON",
+            "apellido": "NG WONG",
+            "jersey": "70"
+          },
+          {
+            "nombre": "RICARDO",
+            "apellido": "RAMIREZ",
+            "jersey": "72"
+          },
+          {
+            "nombre": "GABRIEL",
+            "apellido": "CANDANEDO",
+            "jersey": "73"
+          },
+          {
+            "nombre": "ALEJANDRO",
+            "apellido": "LUNA",
+            "jersey": "75"
+          },
+          {
+            "nombre": "DJBRIL",
+            "apellido": "MC CATTY",
+            "jersey": "76"
+          },
+          {
+            "nombre": "PAULO",
+            "apellido": "HERNANDEZ",
+            "jersey": "77"
+          },
+          {
+            "nombre": "JUSTIN",
+            "apellido": "MCLEAN",
+            "jersey": "79"
+          }
+        ]
+      },
+      {
         "team": "EAGLES",
         "players": [
           {
@@ -2503,362 +2703,162 @@
         ]
       },
       {
-        "team": "KOLTS",
+        "team": "RAIDERS",
         "players": [
           {
-            "nombre": "IAN",
-            "apellido": "LAO",
-            "jersey": "2"
+            "nombre": "Santiago",
+            "apellido": "Sánchez",
+            "jersey": "0"
           },
           {
-            "nombre": "DAMIAN",
-            "apellido": "ESPINOSA CALVO",
-            "jersey": "3"
-          },
-          {
-            "nombre": "NOAH KAL-EL",
-            "apellido": "BAEZ URRIOLA",
-            "jersey": "4"
-          },
-          {
-            "nombre": "ALVARO ALBERTO",
-            "apellido": "TOMÁS REYES",
-            "jersey": "5"
-          },
-          {
-            "nombre": "ELIAS",
-            "apellido": "KRASELNICK",
-            "jersey": "10"
-          },
-          {
-            "nombre": "JULIAN ESTEBAN",
-            "apellido": "REINOSO CHIRIBOGA",
-            "jersey": "11"
-          },
-          {
-            "nombre": "JORGE",
-            "apellido": "TORRES",
-            "jersey": "12"
-          },
-          {
-            "nombre": "IGNACIO",
-            "apellido": "DE SAINT MALO",
-            "jersey": "13"
-          },
-          {
-            "nombre": "THIAGO",
-            "apellido": "PEREGRINA",
-            "jersey": "15"
-          },
-          {
-            "nombre": "TOBIAS",
-            "apellido": "PORTELA",
-            "jersey": "18"
-          },
-          {
-            "nombre": "JHAIR",
-            "apellido": "GREENIDGE",
-            "jersey": "20"
-          },
-          {
-            "nombre": "CHRISTIAN",
-            "apellido": "VALENCIA",
-            "jersey": "22"
-          },
-          {
-            "nombre": "CARLOS ALEXIS",
-            "apellido": "DE GRACIA",
-            "jersey": "25"
-          },
-          {
-            "nombre": "JESUS NAZARETH",
-            "apellido": "LANIADO BONILLA",
-            "jersey": "26"
-          },
-          {
-            "nombre": "LUCAS",
-            "apellido": "CARVAJAL",
-            "jersey": "29"
-          },
-          {
-            "nombre": "ALEJANDRO",
-            "apellido": "VEGA CUENCA",
-            "jersey": "33"
-          },
-          {
-            "nombre": "DIEGO ANTONIO",
-            "apellido": "SANMARTIN ARIAS",
-            "jersey": "42"
-          },
-          {
-            "nombre": "EDUARDO XAVIER",
-            "apellido": "GOMEZ SOLIS",
-            "jersey": "44"
-          },
-          {
-            "nombre": "ARTUR",
-            "apellido": "PALLEROLA",
-            "jersey": "50"
-          },
-          {
-            "nombre": "IAN",
-            "apellido": "SERRANO",
-            "jersey": "51"
-          },
-          {
-            "nombre": "ALFREDO",
-            "apellido": "CARABALLO",
-            "jersey": "53"
-          },
-          {
-            "nombre": "IAN LUCAS",
-            "apellido": "ARJONA",
-            "jersey": "58"
-          },
-          {
-            "nombre": "VALENTIN JOSE",
-            "apellido": "SALAZAR CASTILLO",
-            "jersey": "67"
-          },
-          {
-            "nombre": "ANGELO",
-            "apellido": "DE AGUIAR",
-            "jersey": "70"
-          },
-          {
-            "nombre": "JOSEPH",
-            "apellido": "PINTO",
-            "jersey": "71"
-          },
-          {
-            "nombre": "MARCO",
-            "apellido": "HERNANDEZ",
-            "jersey": "72"
-          },
-          {
-            "nombre": "ANGELLO",
-            "apellido": "RESTREPO",
-            "jersey": "73"
-          },
-          {
-            "nombre": "YARETH",
-            "apellido": "PEREZ",
-            "jersey": "74"
-          },
-          {
-            "nombre": "JONATHAN ALEXANDER",
-            "apellido": "LOPEZ FRANCO",
-            "jersey": "75"
-          },
-          {
-            "nombre": "JOSE",
-            "apellido": "WONG",
-            "jersey": "76"
-          },
-          {
-            "nombre": "ANDER SAID",
-            "apellido": "SAAVEDRA PIMENTEL",
-            "jersey": "77"
-          },
-          {
-            "nombre": "ESTEBAN ELIAS",
-            "apellido": "CABALLERO CERRUD",
-            "jersey": "79"
-          },
-          {
-            "nombre": "HAILE GINMAR",
-            "apellido": "DE LA CRUZ CAÑIZALEZ",
-            "jersey": "85"
-          },
-          {
-            "nombre": "SEBASTIAN",
-            "apellido": "ALFAYA",
-            "jersey": "88"
-          },
-          {
-            "nombre": "JUAN FELIPE",
-            "apellido": "CARRIZO",
-            "jersey": "90"
-          },
-          {
-            "nombre": "JAY",
-            "apellido": "EDWARDS",
-            "jersey": "92"
-          }
-        ]
-      },
-      {
-        "team": "DRAGONS",
-        "players": [
-          {
-            "nombre": "FABIO",
-            "apellido": "QUIROS",
+            "nombre": "Juan",
+            "apellido": "Vincensini",
             "jersey": "1"
           },
           {
-            "nombre": "DYLAN",
-            "apellido": "MUSSA",
+            "nombre": "Juan Manuel",
+            "apellido": "Aizpurúa",
+            "jersey": "2"
+          },
+          {
+            "nombre": "Julián",
+            "apellido": "Mcleod",
+            "jersey": "3"
+          },
+          {
+            "nombre": "Iker",
+            "apellido": "Goytia",
             "jersey": "4"
           },
           {
-            "nombre": "ABEL",
-            "apellido": "RUIZ-DUNKLEY",
+            "nombre": "Fabian",
+            "apellido": "Jiménez",
             "jersey": "5"
           },
           {
-            "nombre": "NICOLAS",
-            "apellido": "BERGANZA",
+            "nombre": "Felipe",
+            "apellido": "Márquez",
+            "jersey": "6"
+          },
+          {
+            "nombre": "Ariel",
+            "apellido": "Barnett",
             "jersey": "7"
           },
           {
-            "nombre": "MARCOS",
-            "apellido": "TREJO",
+            "nombre": "Joaquin",
+            "apellido": "Pinzón",
             "jersey": "8"
           },
           {
-            "nombre": "EMILIO",
-            "apellido": "CANDANEDO",
+            "nombre": "Felipe",
+            "apellido": "Ramírez",
             "jersey": "9"
           },
           {
-            "nombre": "FERMIN",
-            "apellido": "CASTAÑEDAS",
+            "nombre": "Gael",
+            "apellido": "Guzman",
             "jersey": "10"
           },
           {
-            "nombre": "CLEANDRO",
-            "apellido": "GUAMBA",
+            "nombre": "Diego",
+            "apellido": "Him",
             "jersey": "11"
           },
           {
-            "nombre": "FRANCISCO",
-            "apellido": "ARJONA",
+            "nombre": "Javierivan",
+            "apellido": "Rodríguez",
             "jersey": "13"
           },
           {
-            "nombre": "JUAN SEBATIAN",
-            "apellido": "MAHECHA",
+            "nombre": "Lucas",
+            "apellido": "Campos",
             "jersey": "14"
           },
           {
-            "nombre": "TAYRON",
-            "apellido": "MEJIA",
-            "jersey": "15"
-          },
-          {
-            "nombre": "ANDRES",
-            "apellido": "MIRANDA",
+            "nombre": "Roberto",
+            "apellido": "Ferrer",
             "jersey": "17"
           },
           {
-            "nombre": "JERMAINE",
-            "apellido": "BYNOE",
+            "nombre": "Ian",
+            "apellido": "Broce",
+            "jersey": "18"
+          },
+          {
+            "nombre": "Juan Alberto",
+            "apellido": "Sosa",
+            "jersey": "20"
+          },
+          {
+            "nombre": "Felipe",
+            "apellido": "Jiménez",
             "jersey": "21"
           },
           {
-            "nombre": "JORGE LUIS",
-            "apellido": "CANO MOCK",
+            "nombre": "Juan José",
+            "apellido": "Velarde",
+            "jersey": "22"
+          },
+          {
+            "nombre": "Lucas",
+            "apellido": "Espinosa",
             "jersey": "23"
           },
           {
-            "nombre": "ISMAEL",
-            "apellido": "JAEN",
-            "jersey": "30"
+            "nombre": "Gianluigi",
+            "apellido": "Espino",
+            "jersey": "24"
           },
           {
-            "nombre": "CESAR",
-            "apellido": "RUIZ-DUNKLEY",
-            "jersey": "40"
+            "nombre": "Bruno",
+            "apellido": "Giugno",
+            "jersey": "26"
           },
           {
-            "nombre": "EDUARDO",
-            "apellido": "CRESPO",
+            "nombre": "Luis",
+            "apellido": "Cleghorn",
             "jersey": "44"
           },
           {
-            "nombre": "PABLO",
-            "apellido": "LUNA",
-            "jersey": "48"
-          },
-          {
-            "nombre": "ANDRES",
-            "apellido": "PEREN",
+            "nombre": "Lucas",
+            "apellido": "Muñoz",
             "jersey": "50"
           },
           {
-            "nombre": "SEBASTIAN",
-            "apellido": "OCA",
-            "jersey": "51"
+            "nombre": "Andrei",
+            "apellido": "Alvarado",
+            "jersey": "55"
           },
           {
-            "nombre": "ESQUIVEL",
-            "apellido": "DWAYNE",
-            "jersey": "52"
+            "nombre": "Julio",
+            "apellido": "Mosquera",
+            "jersey": "56"
           },
           {
-            "nombre": "ORLANDO",
-            "apellido": "DE LEON",
-            "jersey": "53"
+            "nombre": "Joaquín",
+            "apellido": "Jiménez",
+            "jersey": "58"
           },
           {
-            "nombre": "MATHIAS",
-            "apellido": "MAU",
-            "jersey": "61"
+            "nombre": "Mateo",
+            "apellido": "Lyma Young",
+            "jersey": "69"
           },
           {
-            "nombre": "JOSUE",
-            "apellido": "GOMEZ",
-            "jersey": "64"
-          },
-          {
-            "nombre": "BRYAN",
-            "apellido": "SANCHEZ",
-            "jersey": "65"
-          },
-          {
-            "nombre": "QUINCY",
-            "apellido": "GLADDEN",
-            "jersey": "67"
-          },
-          {
-            "nombre": "KAEL",
-            "apellido": "SMITH",
-            "jersey": "68"
-          },
-          {
-            "nombre": "TRININSON",
-            "apellido": "NG WONG",
-            "jersey": "70"
-          },
-          {
-            "nombre": "RICARDO",
-            "apellido": "RAMIREZ",
+            "nombre": "Emmanuel",
+            "apellido": "Medina",
             "jersey": "72"
           },
           {
-            "nombre": "GABRIEL",
-            "apellido": "CANDANEDO",
+            "nombre": "Gustavo",
+            "apellido": "Guerrero",
             "jersey": "73"
           },
           {
-            "nombre": "ALEJANDRO",
-            "apellido": "LUNA",
-            "jersey": "75"
-          },
-          {
-            "nombre": "DJBRIL",
-            "apellido": "MC CATTY",
-            "jersey": "76"
-          },
-          {
-            "nombre": "PAULO",
-            "apellido": "HERNANDEZ",
+            "nombre": "Ibero",
+            "apellido": "Fernández",
             "jersey": "77"
-          },
-          {
-            "nombre": "JUSTIN",
-            "apellido": "MCLEAN",
-            "jersey": "79"
           }
         ]
       }
@@ -3365,6 +3365,301 @@
         ]
       },
       {
+        "team": "DRAGONS",
+        "players": [
+          {
+            "nombre": "AELOZ",
+            "apellido": "COGLEY",
+            "jersey": "9"
+          },
+          {
+            "nombre": "ADRIAN",
+            "apellido": "DONADI",
+            "jersey": "15"
+          },
+          {
+            "nombre": "HAROLD",
+            "apellido": "AMANZA",
+            "jersey": "16"
+          },
+          {
+            "nombre": "LIAM",
+            "apellido": "WRIGHT",
+            "jersey": "17"
+          },
+          {
+            "nombre": "GABRIEL",
+            "apellido": "GETMAN",
+            "jersey": "20"
+          },
+          {
+            "nombre": "SANTIAGO",
+            "apellido": "CAMBEFORT",
+            "jersey": "21"
+          },
+          {
+            "nombre": "JUAN CARLOS",
+            "apellido": "CHEN PROENZA",
+            "jersey": "22"
+          },
+          {
+            "nombre": "PATRICK",
+            "apellido": "MARSHALL",
+            "jersey": "24"
+          },
+          {
+            "nombre": "JOSUE",
+            "apellido": "LOWE",
+            "jersey": "25"
+          },
+          {
+            "nombre": "VICTOR",
+            "apellido": "TEJADA",
+            "jersey": "29"
+          },
+          {
+            "nombre": "RICARDO",
+            "apellido": "CRISSÓN",
+            "jersey": "44"
+          },
+          {
+            "nombre": "SANTIAGO",
+            "apellido": "BARRIGA SANTOS",
+            "jersey": "51"
+          },
+          {
+            "nombre": "BRANDON",
+            "apellido": "STRANG",
+            "jersey": "52"
+          },
+          {
+            "nombre": "JOSE ELIAS",
+            "apellido": "GABRIEL",
+            "jersey": "53"
+          },
+          {
+            "nombre": "JAIME",
+            "apellido": "GUERRA",
+            "jersey": "55"
+          },
+          {
+            "nombre": "JUAN DIEGO",
+            "apellido": "OLIVER",
+            "jersey": "56"
+          },
+          {
+            "nombre": "ROBERTO",
+            "apellido": "DUARTE",
+            "jersey": "60"
+          },
+          {
+            "nombre": "CALEB",
+            "apellido": "MATOS",
+            "jersey": "63"
+          },
+          {
+            "nombre": "EMILIO",
+            "apellido": "BERRIO",
+            "jersey": "64"
+          },
+          {
+            "nombre": "ISAAC",
+            "apellido": "CALDERON",
+            "jersey": "70"
+          },
+          {
+            "nombre": "THIAGO",
+            "apellido": "ORTEGA",
+            "jersey": "72"
+          },
+          {
+            "nombre": "DIEGO",
+            "apellido": "DE PUENTE",
+            "jersey": "77"
+          },
+          {
+            "nombre": "ANDRES",
+            "apellido": "RAJOY",
+            "jersey": "78"
+          },
+          {
+            "nombre": "ANTONIO",
+            "apellido": "CARBONELL",
+            "jersey": "79"
+          },
+          {
+            "nombre": "OCTAVIO",
+            "apellido": "HESS",
+            "jersey": "82"
+          },
+          {
+            "nombre": "MILAN",
+            "apellido": "CASTILLO",
+            "jersey": "85"
+          },
+          {
+            "nombre": "IÑAKI",
+            "apellido": "NAVARRO",
+            "jersey": "92"
+          },
+          {
+            "nombre": "ISAAC",
+            "apellido": "DELGADO",
+            "jersey": "99"
+          }
+        ]
+      },
+      {
+        "team": "KOLTS",
+        "players": [
+          {
+            "nombre": "GAEL",
+            "apellido": "ROBINSON",
+            "jersey": "0"
+          },
+          {
+            "nombre": "DIEGO",
+            "apellido": "ESPINO",
+            "jersey": "1"
+          },
+          {
+            "nombre": "RAMINO",
+            "apellido": "GÓNGORA",
+            "jersey": "2"
+          },
+          {
+            "nombre": "RILEY",
+            "apellido": "BALTZ",
+            "jersey": "3"
+          },
+          {
+            "nombre": "TYLER",
+            "apellido": "BALTZ",
+            "jersey": "4"
+          },
+          {
+            "nombre": "RICARDO",
+            "apellido": "MULERO",
+            "jersey": "5"
+          },
+          {
+            "nombre": "JEAN MICHAEL",
+            "apellido": "MENDOZA",
+            "jersey": "6"
+          },
+          {
+            "nombre": "RAUL",
+            "apellido": "ZARAK",
+            "jersey": "7"
+          },
+          {
+            "nombre": "NICOLAS",
+            "apellido": "DOMINGUEZ",
+            "jersey": "8"
+          },
+          {
+            "nombre": "CARLOS",
+            "apellido": "DE GRACIA",
+            "jersey": "9"
+          },
+          {
+            "nombre": "MARTIN",
+            "apellido": "VEGAS",
+            "jersey": "10"
+          },
+          {
+            "nombre": "MAX",
+            "apellido": "ST OMAR",
+            "jersey": "15"
+          },
+          {
+            "nombre": "EMANUEL",
+            "apellido": "ROMERO",
+            "jersey": "16"
+          },
+          {
+            "nombre": "ALBERTO",
+            "apellido": "FADUL",
+            "jersey": "17"
+          },
+          {
+            "nombre": "AZIM",
+            "apellido": "DE LA CRUZ",
+            "jersey": "19"
+          },
+          {
+            "nombre": "DANIEL",
+            "apellido": "NOVEY",
+            "jersey": "22"
+          },
+          {
+            "nombre": "ESTEBAN",
+            "apellido": "SANCHEZ",
+            "jersey": "25"
+          },
+          {
+            "nombre": "SANTIAGO",
+            "apellido": "POVEDA",
+            "jersey": "34"
+          },
+          {
+            "nombre": "JASON",
+            "apellido": "HARRIEL",
+            "jersey": "42"
+          },
+          {
+            "nombre": "EYNAR",
+            "apellido": "GUERRA",
+            "jersey": "45"
+          },
+          {
+            "nombre": "ALEJANDRO",
+            "apellido": "HAMILTON",
+            "jersey": "46"
+          },
+          {
+            "nombre": "JUAN PABLO",
+            "apellido": "OTAROLA",
+            "jersey": "50"
+          },
+          {
+            "nombre": "HORACIO",
+            "apellido": "HERNÁNDEZ",
+            "jersey": "52"
+          },
+          {
+            "nombre": "MARCELO",
+            "apellido": "VALENCIA",
+            "jersey": "56"
+          },
+          {
+            "nombre": "ANDRES",
+            "apellido": "ZORITA",
+            "jersey": "60"
+          },
+          {
+            "nombre": "CARLOS",
+            "apellido": "CÁMARA",
+            "jersey": "66"
+          },
+          {
+            "nombre": "GABRIEL",
+            "apellido": "CAMPOS",
+            "jersey": "70"
+          },
+          {
+            "nombre": "LUCIANO",
+            "apellido": "SPADAFORA",
+            "jersey": "74"
+          },
+          {
+            "nombre": "PATRICK",
+            "apellido": "MORRELL",
+            "jersey": "77"
+          }
+        ]
+      },
+      {
         "team": "RAIDERS",
         "players": [
           {
@@ -3676,301 +3971,6 @@
             "nombre": "ESPINOZA",
             "apellido": "LUCAS",
             "jersey": "79"
-          }
-        ]
-      },
-      {
-        "team": "DRAGONS",
-        "players": [
-          {
-            "nombre": "AELOZ",
-            "apellido": "COGLEY",
-            "jersey": "9"
-          },
-          {
-            "nombre": "ADRIAN",
-            "apellido": "DONADI",
-            "jersey": "15"
-          },
-          {
-            "nombre": "HAROLD",
-            "apellido": "AMANZA",
-            "jersey": "16"
-          },
-          {
-            "nombre": "LIAM",
-            "apellido": "WRIGHT",
-            "jersey": "17"
-          },
-          {
-            "nombre": "GABRIEL",
-            "apellido": "GETMAN",
-            "jersey": "20"
-          },
-          {
-            "nombre": "SANTIAGO",
-            "apellido": "CAMBEFORT",
-            "jersey": "21"
-          },
-          {
-            "nombre": "JUAN CARLOS",
-            "apellido": "CHEN PROENZA",
-            "jersey": "22"
-          },
-          {
-            "nombre": "PATRICK",
-            "apellido": "MARSHALL",
-            "jersey": "24"
-          },
-          {
-            "nombre": "JOSUE",
-            "apellido": "LOWE",
-            "jersey": "25"
-          },
-          {
-            "nombre": "VICTOR",
-            "apellido": "TEJADA",
-            "jersey": "29"
-          },
-          {
-            "nombre": "RICARDO",
-            "apellido": "CRISSÓN",
-            "jersey": "44"
-          },
-          {
-            "nombre": "SANTIAGO",
-            "apellido": "BARRIGA SANTOS",
-            "jersey": "51"
-          },
-          {
-            "nombre": "BRANDON",
-            "apellido": "STRANG",
-            "jersey": "52"
-          },
-          {
-            "nombre": "JOSE ELIAS",
-            "apellido": "GABRIEL",
-            "jersey": "53"
-          },
-          {
-            "nombre": "JAIME",
-            "apellido": "GUERRA",
-            "jersey": "55"
-          },
-          {
-            "nombre": "JUAN DIEGO",
-            "apellido": "OLIVER",
-            "jersey": "56"
-          },
-          {
-            "nombre": "ROBERTO",
-            "apellido": "DUARTE",
-            "jersey": "60"
-          },
-          {
-            "nombre": "CALEB",
-            "apellido": "MATOS",
-            "jersey": "63"
-          },
-          {
-            "nombre": "EMILIO",
-            "apellido": "BERRIO",
-            "jersey": "64"
-          },
-          {
-            "nombre": "ISAAC",
-            "apellido": "CALDERON",
-            "jersey": "70"
-          },
-          {
-            "nombre": "THIAGO",
-            "apellido": "ORTEGA",
-            "jersey": "72"
-          },
-          {
-            "nombre": "DIEGO",
-            "apellido": "DE PUENTE",
-            "jersey": "77"
-          },
-          {
-            "nombre": "ANDRES",
-            "apellido": "RAJOY",
-            "jersey": "78"
-          },
-          {
-            "nombre": "ANTONIO",
-            "apellido": "CARBONELL",
-            "jersey": "79"
-          },
-          {
-            "nombre": "OCTAVIO",
-            "apellido": "HESS",
-            "jersey": "82"
-          },
-          {
-            "nombre": "MILAN",
-            "apellido": "CASTILLO",
-            "jersey": "85"
-          },
-          {
-            "nombre": "IÑAKI",
-            "apellido": "NAVARRO",
-            "jersey": "92"
-          },
-          {
-            "nombre": "ISAAC",
-            "apellido": "DELGADO",
-            "jersey": "99"
-          }
-        ]
-      },
-      {
-        "team": "KOLTS",
-        "players": [
-          {
-            "nombre": "GAEL",
-            "apellido": "ROBINSON",
-            "jersey": "0"
-          },
-          {
-            "nombre": "DIEGO",
-            "apellido": "ESPINO",
-            "jersey": "1"
-          },
-          {
-            "nombre": "RAMINO",
-            "apellido": "GÓNGORA",
-            "jersey": "2"
-          },
-          {
-            "nombre": "RILEY",
-            "apellido": "BALTZ",
-            "jersey": "3"
-          },
-          {
-            "nombre": "TYLER",
-            "apellido": "BALTZ",
-            "jersey": "4"
-          },
-          {
-            "nombre": "RICARDO",
-            "apellido": "MULERO",
-            "jersey": "5"
-          },
-          {
-            "nombre": "JEAN MICHAEL",
-            "apellido": "MENDOZA",
-            "jersey": "6"
-          },
-          {
-            "nombre": "RAUL",
-            "apellido": "ZARAK",
-            "jersey": "7"
-          },
-          {
-            "nombre": "NICOLAS",
-            "apellido": "DOMINGUEZ",
-            "jersey": "8"
-          },
-          {
-            "nombre": "CARLOS",
-            "apellido": "DE GRACIA",
-            "jersey": "9"
-          },
-          {
-            "nombre": "MARTIN",
-            "apellido": "VEGAS",
-            "jersey": "10"
-          },
-          {
-            "nombre": "MAX",
-            "apellido": "ST OMAR",
-            "jersey": "15"
-          },
-          {
-            "nombre": "EMANUEL",
-            "apellido": "ROMERO",
-            "jersey": "16"
-          },
-          {
-            "nombre": "ALBERTO",
-            "apellido": "FADUL",
-            "jersey": "17"
-          },
-          {
-            "nombre": "AZIM",
-            "apellido": "DE LA CRUZ",
-            "jersey": "19"
-          },
-          {
-            "nombre": "DANIEL",
-            "apellido": "NOVEY",
-            "jersey": "22"
-          },
-          {
-            "nombre": "ESTEBAN",
-            "apellido": "SANCHEZ",
-            "jersey": "25"
-          },
-          {
-            "nombre": "SANTIAGO",
-            "apellido": "POVEDA",
-            "jersey": "34"
-          },
-          {
-            "nombre": "JASON",
-            "apellido": "HARRIEL",
-            "jersey": "42"
-          },
-          {
-            "nombre": "EYNAR",
-            "apellido": "GUERRA",
-            "jersey": "45"
-          },
-          {
-            "nombre": "ALEJANDRO",
-            "apellido": "HAMILTON",
-            "jersey": "46"
-          },
-          {
-            "nombre": "JUAN PABLO",
-            "apellido": "OTAROLA",
-            "jersey": "50"
-          },
-          {
-            "nombre": "HORACIO",
-            "apellido": "HERNÁNDEZ",
-            "jersey": "52"
-          },
-          {
-            "nombre": "MARCELO",
-            "apellido": "VALENCIA",
-            "jersey": "56"
-          },
-          {
-            "nombre": "ANDRES",
-            "apellido": "ZORITA",
-            "jersey": "60"
-          },
-          {
-            "nombre": "CARLOS",
-            "apellido": "CÁMARA",
-            "jersey": "66"
-          },
-          {
-            "nombre": "GABRIEL",
-            "apellido": "CAMPOS",
-            "jersey": "70"
-          },
-          {
-            "nombre": "LUCIANO",
-            "apellido": "SPADAFORA",
-            "jersey": "74"
-          },
-          {
-            "nombre": "PATRICK",
-            "apellido": "MORRELL",
-            "jersey": "77"
           }
         ]
       }
